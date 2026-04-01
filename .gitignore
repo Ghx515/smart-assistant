@@ -1,0 +1,51 @@
+# 依赖
+node_modules/
+
+# 构建输出
+dist/
+dist-renderer/
+out/
+release/
+
+# Electron 打包
+*.exe
+*.asar
+*.app
+*.dmg
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+android/*.iml
+
+# iOS
+ios/App/build/
+ios/App/Pods/
+ios/App/*.xcworkspace/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+npm-debug.log*
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 测试文件
+test-*.js
+test-*.js
+
+# 环境变量
+.env
+.env.local
+
+# 包管理器
+.npmrc
+package-lock.json
